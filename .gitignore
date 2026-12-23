@@ -1,0 +1,24 @@
+# Environment secrets
+.env
+
+# Python virtual environment and cache
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Uploaded candidate photos (keep folder with .gitkeep)
+static/uploads/*
+!static/uploads/.gitkeep
+!static/uploads/candidate_sample_1.jpg
+
+# Node / React build artifacts
+node_modules/
+dist/
+
+# IDE and OS files
+.vscode/
+.DS_Store
+Thumbs.db
